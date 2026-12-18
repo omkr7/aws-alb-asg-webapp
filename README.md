@@ -1,6 +1,6 @@
 # aws-alb-asg-webapp
 Designed and deployed a scalable and fault-tolerant web application.
-
+Author- Om kumar
 # AWS High Availability Web Application (ALB + Auto Scaling + EC2)
 
 This project demonstrates a production-ready **Highly Available Web Application** on AWS using:
